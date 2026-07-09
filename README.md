@@ -81,7 +81,7 @@ Revenue can look healthy on paper while profitability quietly erodes — through
 
 | Attribute | Detail |
 |---|---|
-| Source | [Kaggle — Global Superstore](https://www.kaggle.com/datasets/kyanyoga/global-superstore-dataset) |
+| Source | [Kaggle — Global Superstore](https://www.kaggle.com/code/abdelazizelserty/global-superstore-dataset?select=superstore.csv) |
 | Period | January 2011 – December 2014 |
 | Line items | 51,290 |
 | Unique orders | 25,035 |
